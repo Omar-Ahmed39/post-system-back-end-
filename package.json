@@ -1,0 +1,17 @@
+{
+  "name": "omar-ahmed-sun-wed-7-10-assignment6-01001940537",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start:dev":"node --watch ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.22.1",
+    "sequelize": "^6.37.8"
+  }
+}
